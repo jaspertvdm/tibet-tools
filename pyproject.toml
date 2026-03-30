@@ -3,9 +3,9 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "tibet-marketplace"
+name = "tibet-tools"
 version = "0.1.0"
-description = "MCP Marketplace for Claude Code — browse, install, and manage 20+ AI tools with TIBET provenance"
+description = "MCP tools for Claude Code — browse, install, and manage 20+ AI tools with TIBET provenance"
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
@@ -14,7 +14,7 @@ authors = [
     {name = "R. AI", email = "root_idd@humotica.nl"},
 ]
 keywords = [
-    "mcp", "marketplace", "claude-code", "tibet", "provenance",
+    "mcp", "tools", "claude-code", "tibet", "provenance",
     "ai-tools", "slash-commands", "ainternet", "humotica"
 ]
 classifiers = [
@@ -40,14 +40,14 @@ full = ["InquirerPy>=0.3.4", "tibet-core>=0.2.0"]
 dev = ["pytest>=7.0", "ruff>=0.1.0"]
 
 [project.scripts]
-tibet-market = "tibet_marketplace.cli:main"
+tibet-tools = "tibet_tools.cli:main"
 
 [project.urls]
 Homepage = "https://humotica.com"
-Repository = "https://github.com/jaspertvdm/tibet-marketplace"
-Documentation = "https://humotica.com/docs/marketplace"
+Repository = "https://github.com/jaspertvdm/tibet-tools"
+Documentation = "https://humotica.com/docs/tools"
 "IETF Draft" = "https://datatracker.ietf.org/doc/draft-vandemeent-tibet-provenance/"
 "PyPI (tibet-core)" = "https://pypi.org/project/tibet-core/"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/tibet_marketplace"]
+packages = ["src/tibet_tools"]

@@ -1,4 +1,4 @@
-"""tibet-market CLI — MCP Marketplace for Claude Code."""
+"""tibet-tools CLI — MCP Tools for Claude Code."""
 
 import argparse
 import json
@@ -81,7 +81,7 @@ def cmd_init(args):
 
     print()
     print("╔═══════════════════════════════════════════════╗")
-    print("║   tibet-marketplace — Slash Commands Installed ║")
+    print("║   tibet-tools — Slash Commands Installed        ║")
     print("╚═══════════════════════════════════════════════╝")
     print()
 
@@ -152,8 +152,8 @@ def cmd_list(args):
             print(f"    {'':25s} {s['description'][:55]}")
             print()
 
-    print(f"  Install: tibet-market init")
-    print(f"  Details: tibet-market info <server-id>")
+    print(f"  Install: tibet-tools init")
+    print(f"  Details: tibet-tools info <server-id>")
     print()
 
 
@@ -170,7 +170,7 @@ def cmd_info(args):
 
     if not server:
         print(f"Server '{args.server}' not found.", file=sys.stderr)
-        print(f"Use 'tibet-market list' to see available servers.", file=sys.stderr)
+        print(f"Use 'tibet-tools list' to see available servers.", file=sys.stderr)
         sys.exit(1)
 
     if args.json:
@@ -242,7 +242,7 @@ def cmd_categories(args):
         print(f"    {'':20s}  {cat['description']}")
         print()
 
-    print(f"  Filter: tibet-market list --category core_tibet")
+    print(f"  Filter: tibet-tools list --category core_tibet")
     print()
 
 
@@ -270,8 +270,8 @@ def cmd_search(args):
 
 def main():
     parser = argparse.ArgumentParser(
-        prog="tibet-market",
-        description="MCP Marketplace for Claude Code — browse, install, and manage AI tools",
+        prog="tibet-tools",
+        description="MCP Tools for Claude Code — browse, install, and manage AI tools",
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s 0.1.0")
 
@@ -309,19 +309,19 @@ def main():
     if not args.command:
         # Default: show a quick overview
         print()
-        print("  tibet-market — MCP Marketplace for Claude Code")
-        print("  ─────────────────────────────────────────────")
+        print("  tibet-tools — MCP Tools for Claude Code")
+        print("  ────────────────────────────────────────")
         print()
         print("  Commands:")
-        print("    tibet-market init          Install slash commands into your project")
-        print("    tibet-market list          Browse available MCP servers")
-        print("    tibet-market info <name>   Details about a specific server")
-        print("    tibet-market categories    List server categories")
-        print("    tibet-market search <q>    Search by keyword")
+        print("    tibet-tools init          Install slash commands into your project")
+        print("    tibet-tools list          Browse available MCP servers")
+        print("    tibet-tools info <name>   Details about a specific server")
+        print("    tibet-tools categories    List server categories")
+        print("    tibet-tools search <q>    Search by keyword")
         print()
         print("  Quick start:")
         print("    cd your-project")
-        print("    tibet-market init")
+        print("    tibet-tools init")
         print("    # Now use /install, /agents, /health etc. in Claude Code")
         print()
         return

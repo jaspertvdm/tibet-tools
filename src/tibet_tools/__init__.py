@@ -1,13 +1,13 @@
-"""tibet-marketplace — MCP Marketplace for Claude Code.
+"""tibet-tools — MCP Tools for Claude Code.
 
 Browse, install, and manage 20+ AI tools from the HumoticaOS ecosystem.
 Every action tracked with TIBET provenance.
 
 Usage:
-    pip install tibet-marketplace
-    tibet-market init          # Install slash commands into your project
-    tibet-market list          # Browse available MCP servers
-    tibet-market info <name>   # Details about a specific server
+    pip install tibet-tools
+    tibet-tools init          # Install slash commands into your project
+    tibet-tools list          # Browse available MCP servers
+    tibet-tools info <name>   # Details about a specific server
 
 Slash commands added to .claude/commands/:
     /install   — Interactive MCP server installer

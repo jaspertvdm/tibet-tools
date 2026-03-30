@@ -1,10 +1,10 @@
-# tibet-marketplace
+# tibet-tools
 
-**MCP Marketplace for Claude Code** — Browse, install, and manage 20+ AI tools from the HumoticaOS ecosystem.
+**MCP Tools for Claude Code** — Browse, install, and manage 20+ AI tools from the HumoticaOS ecosystem.
 
 ```bash
-pip install tibet-marketplace
-tibet-market init
+pip install tibet-tools
+tibet-tools init
 ```
 
 That's it. You now have 8 slash commands in Claude Code:
@@ -37,27 +37,27 @@ That's it. You now have 8 slash commands in Claude Code:
 
 ```bash
 # Install slash commands into your project
-tibet-market init
+tibet-tools init
 
 # Browse available MCP servers
-tibet-market list
+tibet-tools list
 
 # Filter by category
-tibet-market list --category core_tibet
+tibet-tools list --category core_tibet
 
 # Details about a specific server
-tibet-market info tibet-triage
+tibet-tools info tibet-triage
 
 # Search by keyword
-tibet-market search provenance
+tibet-tools search provenance
 
 # List categories
-tibet-market categories
+tibet-tools categories
 ```
 
 ## How It Works
 
-1. `tibet-market init` copies slash command definitions (`.md` files) into your project's `.claude/commands/` directory
+1. `tibet-tools init` copies slash command definitions (`.md` files) into your project's `.claude/commands/` directory
 2. Claude Code automatically picks up these commands as `/slash-commands`
 3. Each command instructs Claude how to use the MCP tools interactively
 4. Every action creates a TIBET provenance token for audit
@@ -83,8 +83,8 @@ Five IETF Internet-Drafts:
 
 - Python 3.10+
 - Claude Code CLI
-- Optional: `pip install tibet-marketplace[interactive]` for InquirerPy prompts
-- Optional: `pip install tibet-marketplace[full]` for TIBET token integration
+- Optional: `pip install tibet-tools[interactive]` for InquirerPy prompts
+- Optional: `pip install tibet-tools[full]` for TIBET token integration
 
 ## Part of HumoticaOS
 
